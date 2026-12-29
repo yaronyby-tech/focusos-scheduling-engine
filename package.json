@@ -1,0 +1,13 @@
+{
+  "name": "focusos-scheduler-core",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Deterministic, bounded scheduling proposals with explicit availability and deadlines.",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.mjs"
+  }
+}
